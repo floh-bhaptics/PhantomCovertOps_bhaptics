@@ -11,9 +11,9 @@
 local APP_ID  = "6b316f9785b28b98666ece99"
 local API_KEY = "kaBJNaQ8dKp3rfhwXVAK"
 
-local MOD_VERSION = "0.1.0"  -- keep in sync with the release tag (v0.1.0)
+local MOD_VERSION = "1.0.0"  -- keep in sync with the release tag (v1.0.0)
 local MOD_TAG     = "[PhantomCovertOps_bhaptics] "
-local DEBUG       = true     -- true: log effects, state changes and timing. Set to false for a release!
+local DEBUG       = false    -- true: log effects, state changes and timing. Set to false for a release!
 
 -- ─── Tuning ───────────────────────────────────────────────────────────────────
 
